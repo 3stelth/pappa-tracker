@@ -6,6 +6,9 @@
    I nomi dei token restano quelli di prima: cambiano i valori, così le cinque
    sezioni seguono senza rinominare nulla. */
 
+/* Evita lo zoom al doppio tap e lascia disponibili lo scorrimento e il pinch. */
+:where(*){touch-action:manipulation}
+
 :root{
   color-scheme:light;
 
